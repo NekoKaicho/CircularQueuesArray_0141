@@ -74,6 +74,7 @@ public:
 
     void display()
     {
+
         int FRONT_Position = FRONT;
         int REAR_Position = REAR;
 
@@ -157,4 +158,18 @@ int main()
             {
                 return 0;
             }
+            default:
+            {
+                cout << "Invalid option!!" << endl;
+                break;
+            }
+            }
+        }
+        catch (exception& e)
+        {
+            cout << "Check for the values entered." << endl;
+        }
+    }
+    return 0;
+}
 
